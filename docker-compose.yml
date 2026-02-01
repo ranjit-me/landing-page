@@ -1,0 +1,6 @@
+services:
+  templatehub:
+    build: .
+    container_name: templatehub
+    ports:
+      - 8080:8080
